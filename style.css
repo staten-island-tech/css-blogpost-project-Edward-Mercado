@@ -5,19 +5,38 @@ body, * {
     size: 10px;
 }
 
+.stardos-stencil-regular {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+  
+.stardos-stencil-bold {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.stardos-stencil-title {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 700;
+    font-style: normal;
+}
+  
 body {
     background-image: url("cafe-background.jpg");
     width: 100vw;
     background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .title-card {
-    background-color: rgba(255, 104, 29, 0.206);
-    color: rgb(255, 255, 255);
+    background-color: rgba(249, 225, 215, 0.786);
+    color: rgb(0, 0, 0);
     margin: 15px auto;
     padding: 10px;
     height: 100px;
-    width: 80vh;
+    width: 95vh;
     border: 5px solid black;
     border-radius: 30px;
     text-align: center;
@@ -38,23 +57,28 @@ h1 {
     max-width: 80%;
 }
 
+.img-card:hover {
+    max-height: 100%;
+    max-width: 100%;
+}
+
 #left-align-img {
-    position: absolute;
-    left: 10px;
-    top: 50%;
+    position: relative;
+    margin: auto;
+    margin-left: 0;
 }
 
 #right-align-img {
-    position: absolute;
-    right: 10px;
-    top: 50%;
+    position: relative;
+    margin: auto;
+    margin-right: 0;
 }
 
 .item-card {
     border: 6px solid black;
     border-radius: 10px;
     width: 80%;
-    height: 1000px;
+    height: 50vh;
     margin: 10px auto;
     padding: 10px;
 
@@ -65,19 +89,62 @@ h1 {
 }
 
 .text-card {
-    background-color: rgba(25, 20, 20, 0.3);
+    background-color: rgba(25, 20, 20, 0.6);
     border: 6px solid white;
+    border-radius: 10px;
 
-    width: 35%;
+    width: 75%;
     height: 80%;
     margin: auto;
+    padding: 20px;
+}
+
+#left-align-text {
+    position: relative;
+    margin: auto;
+    margin-left: 0;
+}
+
+#right-align-text {
+    position: relative;
+    margin: auto;
+    margin-right: 0;
+}
+
+.item-title {
+    font-size: 2.5em;
+    text-align: left;
+    margin-top: 10px;
 }
 
 #item-1 {
-    background-color: rgba(88, 17, 17, 0.312)
-
+    background-color: rgba(88, 17, 17, 0.312);
+    color: white;
 }
 
-#item-1:hover{
-    background-color: rgba(88, 17, 17, 0.412)
+#item-2 {
+    background-color: rgba(127, 59, 16, 0.312);
+    color: white;
+}
+
+#item-3 {
+    background-color: rgba(146, 105, 8, 0.312);
+    color: white;
+}
+
+
+p {
+    font-size: 1.25em;
+    color: white;
+    margin: auto;
+}
+
+.left-text {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.right-text {
+    text-align: right;
+    margin-right: 20px;
 }
