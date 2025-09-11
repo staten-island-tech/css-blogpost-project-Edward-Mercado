@@ -7,7 +7,7 @@ body, * {
 
 body {
     background-image: url("cafe-background.jpg");
-    height: 100vh;
+    width: 100vw;
 }
 
 .title-card {
@@ -34,4 +34,26 @@ h1 {
     border: 6px solid black;
     border-radius: 30px;
     height: 80%;
+}
+
+.item-card {
+    border: 6px solid black;
+    border-radius: 10px;
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+
+    /* stealing from my sdi css messin around */
+    display: flex;
+    align-items: left;
+    justify-content: center;
+}
+
+.text-card {
+    background-color: rgba(25, 20, 20, 0.3);
+    border: 6px solid white;
+
+    width: 35%;
+    height: 80%;
+    margin: auto;
 }
