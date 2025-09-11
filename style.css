@@ -60,6 +60,8 @@ h1 {
 .img-card:hover {
     max-height: 100%;
     max-width: 100%;
+    border-color: rgba(31, 13, 13, 0.78);
+    margin-top: -10%;
 }
 
 #left-align-img {
@@ -89,7 +91,7 @@ h1 {
 }
 
 .text-card {
-    background-color: rgba(25, 20, 20, 0.6);
+    background-color: rgba(31, 13, 13, 0.78);
     border: 6px solid white;
     border-radius: 10px;
 
