@@ -22,6 +22,12 @@ body, * {
     font-weight: 700;
     font-style: normal;
 }
+
+.stardos-stencil-subtitle {
+    font-family: "Stardos Stencil", system-ui;
+    font-weight: 500;
+    font-style: normal;
+}
   
 body {
     background-image: url("cafe-background.jpg");
@@ -65,8 +71,12 @@ h1 {
     border-color: rgba(31, 13, 13, 0.78);
     margin-top: -10%;
     border-radius: 50px;
-
     animation: "make-img-big" 0.5s 1;
+}
+
+.link-container {
+    text-align: center;
+    margin-top: 20px;
 }
 
 #left-align-img {
@@ -156,6 +166,18 @@ p {
     margin-right: 20px;
 }
 
+a {
+    font-family: "Jersey 15";
+    font-weight: 200;
+    color: rgb(255, 250, 250);
+    font-style: italic;
+    font-size: 1.9em;
+}
+a:hover {
+    color: rgb(188, 86, 86);
+    font-weight: 250;
+}
+
 @keyframes make-img-big {
     0% {
         max-height: 80%;
@@ -171,7 +193,6 @@ p {
         border-radius: 50px;
     }
 }
-
 
 @keyframes make-img-small {
     0% {
