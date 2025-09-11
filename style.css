@@ -28,6 +28,13 @@ body, * {
     font-weight: 600;
     font-style: normal;
 }
+
+.parenthetical {
+    display: inline;
+    font-size: .6em;
+    font-style: italic;
+    color: rgb(247, 235, 235);
+}
   
 body {
     background-image: url("cafe-background.jpg");
