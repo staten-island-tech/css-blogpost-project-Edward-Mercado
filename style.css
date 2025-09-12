@@ -64,20 +64,20 @@ h1 {
 }
 
 .img-card {
+    animation: "make-img-small" 0.5s 1; 
+    transition: all .3s;
     border: 6px solid black;
     border-radius: 30px;
     max-height: 80%;
     max-width: 80%;
-
-    animation: "make-img-small" 0.5s 1;
 }
 .img-card:hover {
+    animation: "make-img-big" 0.5s 1;
     max-height: 100%;
     max-width: 100%;
     border-color: rgba(31, 13, 13, 0.78);
     margin-top: -10%;
     border-radius: 50px;
-    animation: "make-img-big" 0.5s 1;
 }
 
 .link-container {
