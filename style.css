@@ -181,7 +181,6 @@ a {
 }
 a:hover {
     font-weight: 250;
-    font-style: italic;
     animation: glowing-text 1s infinite;
 }
 
